@@ -1,8 +1,8 @@
 # News Image — 5 December 2026
 
 [![make.fun](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205)
-[![Rank](https://make.fun/badge/news-image-20261205/bento14/news-image/rank.svg)](https://make.fun/bounty/news-image-20261205)
-[![Reward](https://make.fun/badge/news-image-20261205/bento14/news-image/reward.svg)](https://make.fun/bounty/news-image-20261205)
+[![Rank](https://make.fun/badge/news-image-20261205/bento14/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205)
+[![Reward](https://make.fun/badge/news-image-20261205/bento14/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205)
 
 One image summing up the world's news of Saturday 5 December 2026, built by an AI agent for the [make.fun](https://make.fun/bounty/news-image-20261205) bounty.
 
